@@ -1,0 +1,36 @@
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 0;
+}
+
+.loader-spinner {
+  position: relative;
+  width: 5rem;
+  height: 5rem;
+}
+
+.loader-circle-bg {
+  position: absolute;
+  inset: 0;
+  border: 4px solid rgba(139, 92, 246, 0.3);
+  border-radius: 50%;
+}
+
+.loader-circle {
+  position: absolute;
+  inset: 0;
+  border: 4px solid transparent;
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 2s linear infinite;
+}
+
+.loader-text {
+  margin-top: 1.5rem;
+  color: var(--color-gray-400);
+  font-size: 1.125rem;
+  animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
